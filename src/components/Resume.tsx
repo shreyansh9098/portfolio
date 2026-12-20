@@ -44,7 +44,7 @@ const Resume = () => {
   </div>
 
   <a 
-    href="Resume.pdf" 
+    href="shreyansh Patel Resume(2).pdf" 
     target="_blank" 
     rel="noopener noreferrer" 
     download="Resume.pdf"
