@@ -47,7 +47,7 @@ const Resume = () => {
     href="shreyansh Patel Resume(2).pdf" 
     target="_blank" 
     rel="noopener noreferrer" 
-    download="Resume.pdf"
+    download="shreyansh Patel Resume(2).pdf"
     type="application/pdf"
   >
     <button className="inline-flex items-center px-6 py-3 bg-blue-600 hover:bg-blue-700 transition-colors rounded-lg text-white font-medium">
