@@ -8,7 +8,7 @@ const educationData = [
   {
     degree: 'B.Tech in Artificial Intelligence',
     school: 'Sage University Indore',
-    period: 'September 2022 - September 2026',
+    period: 'September 2022 - June 2026',
     description: 'Specializing in Artificial Intelligence with a focus on machine learning, deep learning, and computer vision.',
     icon: Brain,
   },
