@@ -25,7 +25,7 @@ const Resume = () => {
         transition={{ duration: 0.5 }}
         className="text-center mb-12"
       >
-        <h2 className="text-4xl font-bold mb-4">Resume</h2>
+        <h2 className="text-4xl font-bold mb-4">shreyansh Patel Resume(2)</h2>
         <div className="w-20 h-1 bg-blue-500 mx-auto" />
       </motion.div>
 
